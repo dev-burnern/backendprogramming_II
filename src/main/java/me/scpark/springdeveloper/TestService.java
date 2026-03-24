@@ -1,6 +1,5 @@
 package me.scpark.springdeveloper;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -8,10 +7,17 @@ import java.util.List;
 @Service
 public class TestService {
 
-    @Autowired
-    TestRepository memberRepository;
-    public List<Member> getAllMembers(){
-        return memberRepository.findAll(); // select * from member;
+    private final TestRepository memberRepository;
 
+    public TestService(TestRepository memberRepository) {
+        this.memberRepository = memberRepository;
+    }
+
+    public List<Member> getAllMembers() {
+        return memberRepository.findAllByOrderByIdDesc();
+    }
+
+    public Member saveMember(Member member) {
+        return memberRepository.save(member);
     }
 }
