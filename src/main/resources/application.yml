@@ -1,11 +1,12 @@
 spring:
+  h2:
+    console:
+      enabled: true
   jpa:
     show-sql: true
     properties:
       hibernate:
         format_sql: true
-    defer-datasource-initialization: true
 
-  sql:
-    init:
-      mode: always
+    # 테이블 생성 후에 data.sql 생성
+    defer-datasource-initialization: true
