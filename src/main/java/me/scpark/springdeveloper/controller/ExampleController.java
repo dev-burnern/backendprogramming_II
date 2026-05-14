@@ -9,6 +9,7 @@ import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
 
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -26,6 +27,7 @@ public class ExampleController {
 //        model.addAttribute("error", "에러 발생");
         Person p = new Person(1L, "고길동", 18, List.of("운동", "독서", "영화", "음악"));
         model.addAttribute("person", p);
+        model.addAttribute("today", LocalDate.now());
         return "example"; // src/main/resources/templates/example.html
     }
 }
