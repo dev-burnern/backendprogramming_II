@@ -44,6 +44,6 @@ public class BlogViewController {
             Article article = blogService.findById(id);
             model.addAttribute("article", new ArticleViewResponse(article));
         }
-        return "newarticel";
+        return "new-article"; // src/main/resources/templates/new-article.html
     }
 }
