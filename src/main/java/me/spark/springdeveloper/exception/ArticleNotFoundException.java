@@ -1,4 +1,4 @@
-package me.scpark.springdeveloper.exception;
+package me.spark.springdeveloper.exception;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.ResponseStatus;

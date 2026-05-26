@@ -1,4 +1,4 @@
-package me.scpark.springdeveloper.dto;
+package me.spark.springdeveloper.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;

@@ -1,7 +1,7 @@
-package me.scpark.springdeveloper.dto;
+package me.spark.springdeveloper.dto;
 
 import lombok.Getter;
-import me.scpark.springdeveloper.dao.Article;
+import me.spark.springdeveloper.dao.Article;
 
 @Getter
 public class ArticleResponse {

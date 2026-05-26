@@ -1,4 +1,4 @@
-package me.scpark.springdeveloper.dao;
+package me.spark.springdeveloper.dao;
 
 import jakarta.persistence.*;
 import lombok.Builder;

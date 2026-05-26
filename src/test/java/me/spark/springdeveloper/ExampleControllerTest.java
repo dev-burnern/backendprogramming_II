@@ -1,4 +1,4 @@
-package me.scpark.springdeveloper;
+package me.spark.springdeveloper;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

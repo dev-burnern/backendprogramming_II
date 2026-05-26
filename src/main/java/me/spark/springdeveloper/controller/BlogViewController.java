@@ -1,10 +1,10 @@
-package me.scpark.springdeveloper.controller;
+package me.spark.springdeveloper.controller;
 
 import lombok.RequiredArgsConstructor;
-import me.scpark.springdeveloper.dao.Article;
-import me.scpark.springdeveloper.dto.ArticleResponse;
-import me.scpark.springdeveloper.dto.ArticleViewResponse;
-import me.scpark.springdeveloper.service.BlogService;
+import me.spark.springdeveloper.dao.Article;
+import me.spark.springdeveloper.dto.ArticleResponse;
+import me.spark.springdeveloper.dto.ArticleViewResponse;
+import me.spark.springdeveloper.service.BlogService;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;

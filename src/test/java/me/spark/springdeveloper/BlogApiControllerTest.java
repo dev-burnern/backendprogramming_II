@@ -1,9 +1,9 @@
-package me.scpark.springdeveloper;
+package me.spark.springdeveloper;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import me.scpark.springdeveloper.dao.Article;
-import me.scpark.springdeveloper.dto.UpdateArticleRequest;
-import me.scpark.springdeveloper.repository.BlogRepository;
+import me.spark.springdeveloper.dao.Article;
+import me.spark.springdeveloper.dto.UpdateArticleRequest;
+import me.spark.springdeveloper.repository.BlogRepository;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;

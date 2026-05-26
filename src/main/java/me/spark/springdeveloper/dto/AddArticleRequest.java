@@ -1,9 +1,9 @@
-package me.scpark.springdeveloper.dto;
+package me.spark.springdeveloper.dto;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
-import me.scpark.springdeveloper.dao.Article;
+import me.spark.springdeveloper.dao.Article;
 
 @Getter
 @NoArgsConstructor

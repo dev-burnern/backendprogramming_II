@@ -1,11 +1,11 @@
-package me.scpark.springdeveloper.service;
+package me.spark.springdeveloper.service;
 
 import lombok.RequiredArgsConstructor;
-import me.scpark.springdeveloper.dao.Article;
-import me.scpark.springdeveloper.dto.AddArticleRequest;
-import me.scpark.springdeveloper.dto.UpdateArticleRequest;
-import me.scpark.springdeveloper.exception.ArticleNotFoundException;
-import me.scpark.springdeveloper.repository.BlogRepository;
+import me.spark.springdeveloper.dao.Article;
+import me.spark.springdeveloper.dto.AddArticleRequest;
+import me.spark.springdeveloper.dto.UpdateArticleRequest;
+import me.spark.springdeveloper.exception.ArticleNotFoundException;
+import me.spark.springdeveloper.repository.BlogRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 

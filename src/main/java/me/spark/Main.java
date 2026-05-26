@@ -1,4 +1,4 @@
-package me.scpark;
+package me.spark;
 
 public class Main {
 
