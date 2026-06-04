@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
+import org.springframework.security.test.context.support.WithMockUser;
 import org.springframework.test.web.servlet.MockMvc;
 
 import static org.hamcrest.Matchers.containsString;
@@ -21,6 +22,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 
 @SpringBootTest
 @AutoConfigureMockMvc
+@WithMockUser
 class BlogViewControllerTest {
 
     @Autowired
@@ -74,7 +76,7 @@ class BlogViewControllerTest {
     void newArticlePageRenders() throws Exception {
         mockMvc.perform(get("/new-article"))
                 .andExpect(status().isOk())
-                .andExpect(view().name("newarticel"))
+                .andExpect(view().name("new-article"))
                 .andExpect(model().attributeExists("article"))
                 .andExpect(content().string(containsString("등록")));
     }
@@ -89,7 +91,7 @@ class BlogViewControllerTest {
 
         mockMvc.perform(get("/new-article").param("id", article.getId().toString()))
                 .andExpect(status().isOk())
-                .andExpect(view().name("newarticel"))
+                .andExpect(view().name("new-article"))
                 .andExpect(model().attributeExists("article"))
                 .andExpect(content().string(containsString("Edit article")))
                 .andExpect(content().string(containsString("Edit content")));
