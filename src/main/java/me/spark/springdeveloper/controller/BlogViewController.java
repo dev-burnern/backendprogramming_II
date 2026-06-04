@@ -2,9 +2,11 @@ package me.spark.springdeveloper.controller;
 
 import lombok.RequiredArgsConstructor;
 import me.spark.springdeveloper.dao.Article;
+import me.spark.springdeveloper.dao.User;
 import me.spark.springdeveloper.dto.ArticleResponse;
 import me.spark.springdeveloper.dto.ArticleViewResponse;
 import me.spark.springdeveloper.service.BlogService;
+import org.springframework.security.core.Authentication;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -21,12 +23,26 @@ public class BlogViewController {
 
     // todo :  게시글 목록 뷰를 만들어 주는 메서드
     @GetMapping("/articles")
-    public String getArticles(Model model) {
+    public String getArticles(Model model, Authentication authentication) {
         List<ArticleResponse> articles =
                 blogService.findAll().stream().map(ArticleResponse::new).toList();
 
         model.addAttribute("articles", articles);
+        model.addAttribute("nickname", getNickname(authentication));
         return "articles"; // src/main/resources/templates/articles.html
+    }
+
+    private String getNickname(Authentication authentication) {
+        if (authentication == null) {
+            return "";
+        }
+
+        Object principal = authentication.getPrincipal();
+        if (principal instanceof User user) {
+            return user.getNickname();
+        }
+
+        return authentication.getName();
     }
 
     @GetMapping("/articles/{id}")
