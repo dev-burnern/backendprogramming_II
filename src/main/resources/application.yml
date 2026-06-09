@@ -13,3 +13,6 @@ spring:
 
     # 테이블 생성 후에 data.sql 생성
     defer-datasource-initialization: true
+  jwt:
+    issuer: scpark@yju.ac.kr
+    secret-key: study-springboot
