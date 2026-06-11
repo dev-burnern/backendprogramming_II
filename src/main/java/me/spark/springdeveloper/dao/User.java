@@ -28,14 +28,10 @@ public class User implements UserDetails {
     @Column(name="password")
     private String password;
 
-    @Column(name="nickname", nullable = false)
-    private String nickname;
-
     @Builder
-    public User(String email, String password, String nickname) {
+    public User(String email, String password) {
         this.email = email;
         this.password = password;
-        this.nickname = nickname;
     }
 
     @Override
